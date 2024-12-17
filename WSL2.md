@@ -10,8 +10,7 @@ wsl --install -d Ubuntu-24.04
 ```
 sudo apt update && sudo apt upgrade -y && \
 sudo apt-get install -y libusb-1.0 python3-pip python3-venv  && \
-curl -fsSL https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/system/99-platformio-udev.rules | \
-sudo tee /etc/udev/rules.d/99-platformio-udev.rules && \
+curl -fsSL https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/system/99-platformio-udev.rules | sudo tee /etc/udev/rules.d/99-platformio-udev.rules && \
 sudo usermod -a -G dialout $USER && sudo service udev restart
 
 ```
